@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ⚡ 下载 Windows 便携版（ZIP）
+    url: https://github.com/llongwang751-arch/yanzhi-ai-independent/releases/latest
+    about: 普通用户请从 Releases 下载 yanzhi-ai-independent-windows-x64.zip，勿点 Code → Download ZIP
+  - name: 🛟 新手下载与常见排障指南
+    url: https://github.com/llongwang751-arch/yanzhi-ai-independent/blob/main/docs/%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E4%B8%8E%E4%B8%8B%E8%BD%BD%E6%8E%92%E9%9A%9C.md
+    about: SmartScreen 提示、WebView2 缺失、解压位置与 SHA-256 校验解答
+  - name: 📖 完整使用手册
+    url: https://github.com/llongwang751-arch/yanzhi-ai-independent/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md
+    about: 剧本分镜、原版作品迁移、剪映导出、模型路由与桌宠玩法说明

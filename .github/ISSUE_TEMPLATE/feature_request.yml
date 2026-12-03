@@ -1,0 +1,20 @@
+name: 💡 功能建议（Feature Request）
+description: 提出新功能想法、工作流优化或平台接入需求
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的创作场景与痛点
+      description: 你在做漫剧的哪个环节遇到了不便？
+      placeholder: 例如：批量导入 30 镜剧本后，我希望一键统一设置时长与参考图……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的解决方案
+      placeholder: 描述你希望的按钮位置、交互方式或导出格式
+    validations:
+      required: true

@@ -1,0 +1,49 @@
+name: 🐛 问题反馈（Bug Report）
+description: 报告程序异常、界面错位、导出失败或数据问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请确认你已从 [Releases 最新版](https://github.com/llongwang751-arch/yanzhi-ai-independent/releases/latest) 下载便携包并解压到可写目录运行。
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      placeholder: 例如：v2026.12.03.8（便携版 EXE / 源码运行）
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统环境
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请尽量写清点击路径与操作顺序
+      placeholder: |
+        1. 打开项目 → 分镜页
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果与实际结果
+      placeholder: 期望发生什么，实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或报错日志（选填）
+      description: 可直接将截图拖入此文本框，有助于更快定位问题
