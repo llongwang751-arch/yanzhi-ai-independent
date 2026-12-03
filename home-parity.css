@@ -1,0 +1,22 @@
+.poster-foot { position: relative; }
+.poster-foot .poster-more {
+  position:absolute; right:0; top:2px; display:grid; place-items:center; width:26px; height:26px;
+  background:var(--surface); border:1px solid var(--line); border-radius:6px; color:var(--muted); opacity:0; cursor:pointer;
+}
+.poster-card:is(:hover,:focus-within) .poster-more {opacity:1}
+.poster-foot .poster-more .ic,.poster-quick-btn .ic,.poster-open-hint .ic,.trash-project-actions .ic {width:1em;height:1em}
+.poster-selector input {width:15px;height:15px;accent-color:var(--gold)}
+.poster-card .poster-quick-btn {padding:0}
+.poster-grid.as-list .poster-card.project-open {display:grid;grid-template-columns:minmax(140px,22%) minmax(0,1fr);grid-template-rows:1fr}
+.poster-grid.as-list .poster-card.project-open .poster-cover {height:100%;aspect-ratio:auto}
+.projects-dashboard .library-tools #delete-many:disabled {
+  background: var(--control-disabled-bg);
+  color: var(--control-disabled-ink);
+  border-color: var(--line-strong);
+  opacity: 1;
+}
+
+@media (min-width: 1024px) {
+  .projects-dashboard .library-bar { padding-block: 7px; }
+  .projects-dashboard .library-tools #export-many:not([hidden]) + #lib-refresh { margin-left: 12px; }
+}

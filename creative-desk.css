@@ -1,0 +1,4 @@
+body[data-view=canvas] #workspace{height:calc(100dvh / var(--ui-scale,1));padding:0;width:100%;max-width:none;overflow:hidden;}
+body[data-view=canvas] .canvas-editor-view{height:100%}
+body[data-view=writing] #workspace{min-width:0}
+#workspace .writer-page button,#workspace .canvas-editor-view button,#workspace .canvas-library-view button{font-family:inherit}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="daybreak" data-sidebar="expanded" data-ui-scale="100">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eceef3">
+  <title>盐值AI独立版</title>
+  <link rel="icon" href="/assets/ui/avatar.png">
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="/assets/ui/vendor/element-plus.css">
+  <link rel="stylesheet" href="/assets/ui/styles/v2/foundation.css">
+  <link rel="stylesheet" href="/assets/ui/styles/v2/shell.css">
+  <link rel="stylesheet" href="/assets/ui/styles/v2/studio.css">
+  <link rel="stylesheet" href="/assets/ui/styles/storyboard.css">
+  <link rel="stylesheet" href="/assets/ui/styles/canvas.css">
+  <link rel="stylesheet" href="/assets/ui/styles/elements-drawer.css">
+  <link rel="stylesheet" href="/assets/ui/styles/character-library.css">
+  <link rel="stylesheet" href="/assets/ui/styles/settings.css">
+  <link rel="stylesheet" href="/assets/ui/styles/agent.css">
+  <link rel="stylesheet" href="/assets/ui/styles/responsive.css">
+  <link rel="stylesheet" href="/assets/ui/styles/writer.css">
+  <link rel="stylesheet" href="/assets/ui/styles/cover-studio.css">
+  <link rel="stylesheet" href="/assets/ui/styles/video-split.css">
+  <link rel="stylesheet" href="/assets/ui/styles/chat.css">
+  <link rel="stylesheet" href="/assets/ui/styles/themes.css">
+  <link rel="stylesheet" href="/assets/ui/styles/v2/overrides.css">
+  <link rel="stylesheet" href="/editor.css">
+  <link rel="stylesheet" href="/toolbox.css">
+  <link rel="stylesheet" href="/assistant-desk.css">
+  <link rel="stylesheet" href="/builtin-logs.css">
+  <link rel="stylesheet" href="/companion.css">
+  <link rel="stylesheet" href="/local-ui.css">
+  <link rel="stylesheet" href="/chat-messages.css">
+  <link rel="stylesheet" href="/home-parity.css">
+  <script defer src="/session.js"></script>
+  <script defer src="/seed.js"></script>
+  <script defer src="/shot-video.js"></script>
+  <script defer src="/element-desk.js"></script>
+  <script defer src="/asset-variants.js"></script>
+  <script defer src="/official-shot.js"></script>
+  <script defer src="/assets/ui/shotBodyPreview.js"></script>
+  <script defer src="/shot-video-panel.js"></script>
+  <script defer src="/shot-materials.js"></script>
+  <script defer src="/shot-panels.js"></script>
+  <script defer src="/editor.js"></script>
+  <script defer src="/toolbox.js"></script>
+  <link rel="stylesheet" href="/model-desk.css">
+  <script defer src="/model-desk.js"></script>
+  <script defer src="/chat-tools.js"></script>
+  <script defer src="/chat-preferences.js"></script>
+  <script defer src="/chat-messages.js"></script>
+  <script defer src="/chat-reel.js"></script>
+  <script defer src="/media-extensions.js"></script>
+  <link rel="stylesheet" href="/cover-workbench.css">
+  <link rel="stylesheet" href="/cut-workbench.css">
+  <script defer src="/cover-workbench.js"></script>
+  <script defer src="/cli-desk.js"></script>
+  <link rel="stylesheet" href="/settings-sections.css">
+  <link rel="stylesheet" href="/account-desk.css">
+  <script defer src="/account-desk.js"></script>
+  <link rel="stylesheet" href="/hosting-desk.css">
+  <script defer src="/hosting-desk.js"></script>
+  <script defer src="/settings-sections.js"></script>
+  <script defer src="/desk.js"></script>
+  <script defer src="/frame-series.js"></script>
+  <script defer src="/seko-desk.js"></script>
+  <script defer src="/motion-desk.js"></script>
+  <script defer src="/appearance.js"></script>
+  <script defer src="/assistant-desk.js"></script>
+  <script defer src="/queue-desk.js"></script>
+  <script defer src="/pet-games.js"></script>
+  <script defer src="/pet-studio.js"></script>
+  <script defer src="/companion.js"></script>
+  <link rel="stylesheet" href="/pet-panel.css">
+  <script defer src="/pet-panel.js"></script>
+  <link rel="stylesheet" href="/creative-desk.css">
+  <script defer src="/assets/ui/vendor/vue.global.prod.js"></script>
+  <script defer src="/assets/ui/vendor/element-plus.full.min.js"></script>
+  <script defer src="/assets/ui/vendor/element-plus-icons.iife.min.js"></script>
+  <script defer src="/assets/ui/shotPanelRender.js"></script>
+  <script defer src="/assets/ui/creative-views.js"></script>
+  <script defer src="/writer-bridge.js"></script>
+  <script defer src="/canvas-bridge.js"></script>
+  <script defer src="/creative-desk.js"></script>
+  <script defer src="/project-library.js"></script>
+  <script defer src="/studio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">跳到创作区</a>
+  <div id="app"><div class="studio-shell">
+    <aside id="studio-rail" class="side-rail" aria-label="主导航"></aside>
+    <div class="studio-main">
+      <header id="studio-header" class="studio-topbar"></header>
+      <main id="workspace" tabindex="-1" class="content-stage"><p role="status">正在打开本机工作台…</p></main>
+    </div>
+  </div></div>
+  <dialog id="dialog"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body></html>

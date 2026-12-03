@@ -1,0 +1,11 @@
+.chat-message-stream{overflow-wrap:anywhere}
+.chat-message-actions button>svg,.chat-version-row button>svg,.chat-message-files>span>svg,.chat-quote-preview>span>svg{width:1em;height:1em;flex:none}
+.chat-message:focus-within .chat-message-actions{opacity:1}
+.chat-message.found-message{outline:2px solid var(--chat-accent);outline-offset:2px;border-radius:8px}
+.chat-message-files a img{display:block;max-width:72px;max-height:72px;border-radius:8px;object-fit:cover}
+.chat-edit-note{display:block;margin-top:6px;color:var(--chat-muted);font-size:11px}
+.chat-generated-image figcaption button,.chat-quoted-source{cursor:pointer}
+.chat-message .router-replies{width:100%;margin:8px 0}
+.chat-message .chat-message-meta{flex-wrap:wrap}
+.chat-generated-image img{max-width:100%;height:auto}
+@media(hover:none){.chat-message .chat-message-actions{opacity:1;flex-wrap:wrap}}

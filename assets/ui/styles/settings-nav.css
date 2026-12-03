@@ -1,0 +1,54 @@
+/* ---------- 设置 · 左侧分区导航 + 右侧详情 ---------- */
+.settings-layout {
+  width: min(1280px, 100%);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.settings-nav {
+  min-width: 0;
+  position: sticky; top: 84px;
+  display: grid; gap: 16px; align-content: start;
+  padding: 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(170deg, color-mix(in srgb, var(--ink) 3%, transparent), transparent 130px), var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+.settings-nav-head h2 { margin: 4px 0 0; font-size: 21px; line-height: 1.15; letter-spacing: -.01em; }
+.settings-nav-group { display: grid; gap: 4px; }
+.settings-nav-label {
+  padding: 0 10px 5px;
+  color: var(--muted-2);
+  font-size: 10.5px; font-weight: 800;
+  letter-spacing: .12em; text-transform: uppercase;
+}
+.settings-nav-group button {
+  position: relative;
+  display: flex; align-items: center; gap: 10px;
+  min-height: 40px;
+  padding: 9px 12px;
+  border: 1px solid transparent; border-radius: var(--radius-sm);
+  background: transparent; color: var(--muted);
+  font: inherit; font-weight: 700; font-size: 13.5px;
+  text-align: left; cursor: pointer;
+  transition: color .15s, background .15s, border-color .15s;
+}
+.settings-nav-group button .el-icon { font-size: 16px; color: var(--muted-2); transition: color .15s; }
+.settings-nav-group button:hover { color: var(--ink); background: var(--surface-2); }
+.settings-nav-group button:hover .el-icon { color: var(--gold); }
+.settings-nav-group button.active {
+  color: var(--gold);
+  border-color: color-mix(in srgb, var(--gold) 34%, transparent);
+  background: var(--gold-soft);
+}
+.settings-nav-group button.active .el-icon { color: var(--gold); }
+.settings-nav-group button.active::before {
+  content: ""; position: absolute; left: -14px; top: 50%; transform: translateY(-50%);
+  width: 3px; height: 22px; border-radius: 0 3px 3px 0;
+  background: var(--grad-gold);
+}
+.settings-detail { min-width: 0; padding: 24px; animation: rise .35s var(--ease) both; }
+

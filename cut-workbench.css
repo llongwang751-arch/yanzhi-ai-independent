@@ -1,0 +1,8 @@
+body[data-view=cut] #workspace:has(.cut-workbench-host){width:100%;max-width:none;padding:0}
+.cut-workbench-host{font-size:16px;line-height:normal}
+.cut-workbench-host *{box-sizing:border-box}
+.cut-workbench-extra{padding:0 clamp(28px,4vw,68px) 24px;background:var(--bg);text-align:right}
+.cut-workbench-extra button{font:inherit;font-size:11px;color:var(--muted);background:transparent;border:0;cursor:pointer}
+.cut-workbench-extra button:hover{color:var(--cyan-deep);text-decoration:underline}
+@media(min-width:981px){html:has(body[data-view=cut] .cut-workbench-host){scrollbar-gutter:stable;scrollbar-width:auto;scrollbar-color:auto}html:has(body[data-view=cut] .cut-workbench-host)::-webkit-scrollbar{width:10px}}
+@media(max-width:650px){.cut-workbench-host .video-split-studio{padding:18px 10px}.cut-workbench-host .video-split-rule-row{grid-template-columns:minmax(0,1fr) 25px}.cut-workbench-host .video-split-rule-range{grid-column:1/-1}.cut-workbench-host .video-split-head{align-items:center}.cut-workbench-host .video-split-head h1{font-size:30px}}

@@ -1,0 +1,38 @@
+.local-settings-layout .settings-detail>[hidden],.local-settings-layout #image-connection[hidden]{display:none!important}
+.local-settings-layout .settings-detail .salt-text-settings :is(label:has(>#imagemodel),label:has(>#image-separate),#image-connection),.local-settings-layout .settings-detail .salt-image-settings label:has(>#model){display:none!important}
+.local-settings-layout .salt-settings-pane>h2{margin-bottom:14px}.local-settings-layout .salt-settings-pane .page-head{display:none}.local-settings-layout .salt-setting-record{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.local-settings-layout .salt-setting-record p{flex:1 0 100%;white-space:pre-wrap;margin:0}.local-settings-layout .salt-setting-record input{width:112px}.local-settings-layout .salt-settings-pane .formgrid,.local-settings-layout .salt-settings-pane [data-connection]{margin-top:14px}.local-settings-layout .salt-settings-pane .actions{margin:12px 0}.local-settings-layout .salt-settings-pane [data-content]>.panel{background:transparent;box-shadow:none;border:0;padding:0}
+@media(min-width:921px) {
+  .local-settings-layout .settings-nav {top:84px;max-height:none;overflow:visible}
+  .local-settings-layout .settings-nav-group + .settings-nav-group {padding-top:13px;border-top:1px solid var(--line)}
+  .local-settings-layout .settings-nav {gap:18px}
+  .local-settings-layout .settings-detail {padding:26px 28px 24px}
+}
+.local-settings-layout .settings-detail {display:block}
+.local-settings-layout .settings-detail > .panel {box-shadow:none;border:0;border-radius:0;padding:0;background:transparent;margin:0}
+.local-settings-layout .settings-head {display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.local-settings-layout .settings-head h2 {margin:6px 0 0;font-size:24px;line-height:1.2}
+.local-settings-layout .settings-head .eyebrow {font-size:11px;letter-spacing:.16em}
+.local-settings-layout .settings-detail>.settings-account-overview {margin-bottom:22px}
+.local-settings-layout .account-integration {gap:10px;margin:0}
+.local-settings-layout .account-integration .settings-account-card {min-height:114px;padding:18px 22px;border-radius:16px}
+.local-settings-layout .account-integration .builtin-points-card {min-height:89px;background:linear-gradient(135deg,color-mix(in srgb,var(--gold-soft) 70%,var(--surface)),var(--surface));border:1px solid color-mix(in srgb,var(--gold) 28%,var(--line));border-radius:14px}
+.local-settings-layout .account-integration .builtin-points-value {grid-template-columns:minmax(0,auto) auto;align-items:baseline;text-align:right}
+.local-settings-layout .account-integration .builtin-points-value em {grid-column:1/-1}
+.local-settings-layout .settings-account-card .account-source {margin-top:6px}
+.local-settings-layout .settings-account-card .account-source[open] form {min-width:min(380px,100%);}
+.local-settings-layout .salt-steppers {display:grid;gap:18px}
+.local-settings-layout .salt-steppers fieldset {margin:0;border:0;padding:0}
+.local-settings-layout .salt-steppers .field {align-items:start}
+.local-settings-layout .salt-steppers input[type=number] {width:152px}
+.local-settings-layout .settings-save {border-top:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.local-settings-layout .settings-save small {color:var(--muted)}
+@media(max-width:920px){.local-settings-layout .settings-detail {padding:18px}}
+.prompt-manager{display:grid;grid-template-columns:minmax(170px,30%) minmax(0,1fr);gap:16px}
+.prompt-manager>aside,.prompt-manager>section{min-width:0;min-height:260px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);padding:14px}
+.prompt-manager .prompt-items{display:grid;align-content:start;gap:4px}.prompt-items button{font:inherit;cursor:pointer;border:1px solid transparent;border-radius:7px;background:transparent;text-align:left;color:var(--ink);padding:7px 9px}
+.prompt-items button[aria-pressed=true]{background:var(--gold-soft);border-color:var(--line);color:var(--gold)}
+.prompt-manager .actions{display:flex;gap:5px}.prompt-manager .actions button+button{margin:0}
+.prompt-placeholder{height:100%;min-height:220px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;color:var(--muted)}
+.prompt-placeholder .ic{width:28px;height:28px;color:var(--gold)}
+@media(max-width:780px){.prompt-manager{grid-template-columns:1fr}}

@@ -1,0 +1,13 @@
+片库数据/
+运行环境/
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+/*.exe
+/engines/ffmpeg.exe
+*.zip
+*.spec
+/dist/
+/build/

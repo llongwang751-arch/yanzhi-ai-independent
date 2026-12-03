@@ -1,0 +1,27 @@
+{
+  "apiVersion": 1,
+  "id": "volcengine-ark-seedream",
+  "name": "火山方舟 Seedream",
+  "version": "1.0.0",
+  "author": "盐值AI独立版",
+  "description": "使用火山方舟 API Key，根据文字或多张参考图生成图片。组图默认关闭。",
+  "defaultChannel": {
+    "name": "火山方舟 Seedream",
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/v3"
+  },
+  "kinds": [
+    "image"
+  ],
+  "network": [
+    "https://ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com",
+    "https://ark-acg-cn-beijing.tos-cn-beijing.volces.com"
+  ],
+  "configFields": [
+    {
+      "key": "maxImages",
+      "label": "每次生成的图片上限（1 为单图，组图按实际产量计费）",
+      "type": "number",
+      "default": 1
+    }
+  ]
+}
