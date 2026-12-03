@@ -11,3 +11,6 @@ __pycache__/
 *.spec
 /dist/
 /build/
+
+/app/engines/ffmpeg.exe
+/app/*.exe
